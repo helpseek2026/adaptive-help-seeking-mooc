@@ -70,7 +70,7 @@ fig = plt.figure(figsize=FIGSIZE)
 gs_top = fig.add_gridspec(1, 1, left=0.35, right=0.97, top=0.90, bottom=0.32)
 gs_bot = fig.add_gridspec(1, 1, left=0.05, right=0.97, top=0.18, bottom=0.08)
 
-# ---------- Panel (a): 分类矩阵热图 ----------
+
 ax = fig.add_subplot(gs_top[0])
 
 y_positions = np.zeros(len(d))
